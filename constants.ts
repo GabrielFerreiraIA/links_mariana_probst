@@ -18,7 +18,7 @@ export const LINKS_DATA: LinkItem[] = [
   },
   {
     title: 'Youtube Mariana',
-    url: 'https://www.youtube.com/@portalconscienciaintegrati9089',
+    url: 'https://www.youtube.com/@mluxmaga/',
     imageUrl: 'https://i.imgur.com/eDEPM7R.png',
   },
   {
